@@ -5,7 +5,7 @@ title: "Long Live the C: Frequently Asked Questions"
 description: "."
 toc: true
 wip: true
-date: 2023-10-05
+date: 2023-09-01
 categories: C
 ---
 
