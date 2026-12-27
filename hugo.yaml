@@ -79,6 +79,17 @@ menu:
       weight: 40
 
 markup:
+  goldmark:
+    extensions:
+      passthrough:
+        enable: true
+        delimiters:
+          inline:
+            - ['$', '$']
+            - ['\(', '\)']
+          block:
+            - ['$$', '$$']
+            - ['\[', '\]']
   highlight:
     noClasses: false
     lineNos: true
